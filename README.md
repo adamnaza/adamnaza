@@ -1,12 +1,6 @@
-👋 Hey, I’m Adam! I’m a Senior Year Computer Science student at Pennsylvania State University, a part time freelance specializing in Data Science, Analytics, and Machine Learning. I love solving problems with code, data, and algorithms, building predictive models, and developing web applications using Java, JavaScript, React Three.js, SpringBoot, and more.
+👋 Hey, I’m Adam! I’m a part-time freelancer focusing in Data Science, Analytics, and Machine Learning. I love solving problems, building predictive models, and developing web applications with Java, JavaScript, React Three.js, Spring Boot, and more.
 
-💡 Some of my projects include forecasting trends, training, optimizing ML models, and building financial systems. I’m always experimenting with new technologies, sharing insights, and creating cool things along the way.
+My projects include forecasting trends, training, and optimizing ML models. I’m always experimenting with new technologies and creating cool things along the way.
 
-🚀 Let’s connect, collaborate, and build something awesome!
+Let’s connect!
 
-
-
-<!---
-adamnaza/adamnaza is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
