@@ -1,6 +1,26 @@
-👋 Hey, I’m Adam! I’m a part-time freelancer focusing in Data Science, Analytics, and Machine Learning. I love solving problems, building predictive models, and developing web applications with Java, JavaScript, React Three.js, Spring Boot, and more.
+<H1 align="center"> Hello There! </H1>
 
-My projects include forecasting trends, training, and optimizing ML models. I’m always experimenting with new technologies and creating cool things along the way.
+I'm Adam from Pennsylvania, USA. A Malaysian studying at Penn State. 
 
-Let’s connect!
+- MSCS student at Penn State
+- Currently learning Next.js, React Native, Advanced Python
+- I build small apps and learn new things
+- I play golf when i'm afk.
+
+<h2> &nbsp;Tools </h2>
+<p align="left">
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" alt="vscode" width="45" height="45"/>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/figma/figma-original.svg" alt="figma" width="45" height="45"/>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" alt="git" width="45" height="45"/>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" alt="github" width="45" height="45"/>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" alt="git" width="45" height="45"/>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" alt="vscode" width="45" height="45"/>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" alt="bash" width="45" height="45"/>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tailwindcss/tailwindcss-original.svg" alt="php" width="45" height="45"/>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/sonarqube/sonarqube-original.svg" alt="sonarqube" width="45" height="45"/>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" alt="python" width="45" height="45"/> 
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" alt="postgres" width="45" height="45"/>
+</p>
+
+
 
