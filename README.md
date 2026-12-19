@@ -5,7 +5,7 @@ I'm Adam from Pennsylvania, USA. A Malaysian studying abroad.
 - MSCS student at Penn State
 - Currently learning Next.js, React Native, Advanced Python
 - I build small apps and learn new things
-- I play golf when i'm afk.
+- I play golf, badminton, and volleyball when i'm afk.
 
 <h2> &nbsp;Tools </h2>
 <p align="left">
