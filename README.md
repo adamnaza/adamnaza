@@ -1,6 +1,6 @@
 <H1 align="center"> Hello There! </H1>
 
-I'm Adam from Pennsylvania, USA. A Malaysian studying at Penn State. 
+I'm Adam from Pennsylvania, USA. A Malaysian studying abroad. 
 
 - MSCS student at Penn State
 - Currently learning Next.js, React Native, Advanced Python
